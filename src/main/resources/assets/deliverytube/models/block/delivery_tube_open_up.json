@@ -1,0 +1,47 @@
+{
+  "credit": "Delivery Tube - connected/open state facing UP. Flared brass opening at the top.",
+  "textures": {
+    "glass":    "deliverytube:block/tube_glass",
+    "brass":    "deliverytube:block/tube_brass",
+    "particle": "deliverytube:block/tube_brass"
+  },
+  "elements": [
+    {
+      "__comment": "Brass base flange",
+      "from": [4, 0, 4],
+      "to":   [12, 3, 12],
+      "faces": {
+        "down":  { "texture": "#brass", "cullface": "down" },
+        "up":    { "texture": "#brass" },
+        "north": { "texture": "#brass" },
+        "south": { "texture": "#brass" },
+        "east":  { "texture": "#brass" },
+        "west":  { "texture": "#brass" }
+      }
+    },
+    {
+      "__comment": "Glass tube body - full height up",
+      "from": [5, 3, 5],
+      "to":   [11, 16, 11],
+      "faces": {
+        "north": { "texture": "#glass" },
+        "south": { "texture": "#glass" },
+        "east":  { "texture": "#glass" },
+        "west":  { "texture": "#glass" }
+      }
+    },
+    {
+      "__comment": "Flared brass collar at top - wider opening toward the chest above",
+      "from": [3, 14, 3],
+      "to":   [13, 16, 13],
+      "faces": {
+        "up":    { "texture": "#brass", "cullface": "up" },
+        "down":  { "texture": "#brass" },
+        "north": { "texture": "#brass" },
+        "south": { "texture": "#brass" },
+        "east":  { "texture": "#brass" },
+        "west":  { "texture": "#brass" }
+      }
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "credit": "Delivery Tube - connected/open state (horizontal). Square elbow corner. NORTH = toward chest. Blockstate rotates for other directions.",
+  "textures": {
+    "glass":    "deliverytube:block/tube_glass",
+    "brass":    "deliverytube:block/tube_brass",
+    "particle": "deliverytube:block/tube_brass"
+  },
+  "elements": [
+    {
+      "__comment": "Brass base flange",
+      "from": [4, 0, 4],
+      "to":   [12, 3, 12],
+      "faces": {
+        "down":  { "texture": "#brass", "cullface": "down" },
+        "up":    { "texture": "#brass" },
+        "north": { "texture": "#brass" },
+        "south": { "texture": "#brass" },
+        "east":  { "texture": "#brass" },
+        "west":  { "texture": "#brass" }
+      }
+    },
+    {
+      "__comment": "Vertical glass tube section - rises from base to the corner height",
+      "from": [5, 3, 5],
+      "to":   [11, 10, 11],
+      "faces": {
+        "south": { "texture": "#glass" },
+        "east":  { "texture": "#glass" },
+        "west":  { "texture": "#glass" },
+        "up":    { "texture": "#glass" }
+      }
+    },
+    {
+      "__comment": "Horizontal glass arm - goes from z=5 (corner) to z=0 (chest face), same height as top of vertical tube",
+      "from": [5, 4, 0],
+      "to":   [11, 10, 5],
+      "faces": {
+        "north": { "texture": "#glass" },
+        "up":    { "texture": "#glass" },
+        "down":  { "texture": "#glass" },
+        "east":  { "texture": "#glass" },
+        "west":  { "texture": "#glass" }
+      }
+    },
+    {
+      "__comment": "Brass flared collar at the chest face opening",
+      "from": [4, 3, 0],
+      "to":   [12, 11, 2],
+      "faces": {
+        "north": { "texture": "#brass" },
+        "south": { "texture": "#brass" },
+        "up":    { "texture": "#brass" },
+        "down":  { "texture": "#brass" },
+        "east":  { "texture": "#brass" },
+        "west":  { "texture": "#brass" }
+      }
+    }
+  ]
+}

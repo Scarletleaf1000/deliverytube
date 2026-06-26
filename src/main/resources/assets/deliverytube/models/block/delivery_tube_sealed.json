@@ -1,0 +1,47 @@
+{
+  "credit": "Delivery Tube - sealed/inactive state. Short stub with flat cap.",
+  "textures": {
+    "glass":    "deliverytube:block/tube_glass",
+    "brass":    "deliverytube:block/tube_brass",
+    "particle": "deliverytube:block/tube_brass"
+  },
+  "elements": [
+    {
+      "__comment": "Brass base flange",
+      "from": [4, 0, 4],
+      "to":   [12, 3, 12],
+      "faces": {
+        "down":  { "texture": "#brass", "cullface": "down" },
+        "up":    { "texture": "#brass" },
+        "north": { "texture": "#brass" },
+        "south": { "texture": "#brass" },
+        "east":  { "texture": "#brass" },
+        "west":  { "texture": "#brass" }
+      }
+    },
+    {
+      "__comment": "Short glass tube body",
+      "from": [5, 3, 5],
+      "to":   [11, 8, 11],
+      "faces": {
+        "north": { "texture": "#glass" },
+        "south": { "texture": "#glass" },
+        "east":  { "texture": "#glass" },
+        "west":  { "texture": "#glass" }
+      }
+    },
+    {
+      "__comment": "Flat brass cap on top",
+      "from": [4, 8, 4],
+      "to":   [12, 10, 12],
+      "faces": {
+        "up":    { "texture": "#brass" },
+        "down":  { "texture": "#brass" },
+        "north": { "texture": "#brass" },
+        "south": { "texture": "#brass" },
+        "east":  { "texture": "#brass" },
+        "west":  { "texture": "#brass" }
+      }
+    }
+  ]
+}
